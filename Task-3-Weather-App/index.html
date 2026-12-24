@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkyCast - Live Weather Forecast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="t-clear">
+  <div id="fx" aria-hidden="true"></div>
+  <main class="app">
+    <header class="top">
+      <h1>🌍 SkyCast <small>Live weather &amp; 5-day forecast</small></h1>
+      <button id="unit" class="pill" title="Switch °C / °F">°C</button>
+    </header>
+
+    <form id="form" class="search" autocomplete="off">
+      <input id="q" list="sug" placeholder="Search any city in the world..." aria-label="City name">
+      <datalist id="sug"></datalist>
+      <button class="go" type="submit">Search</button>
+      <button class="pill" type="button" id="loc" title="Use my location">📍</button>
+    </form>
+    <div id="recent" class="chips"></div>
+
+    <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+
+    <section id="out" hidden>
+      <div id="hero" class="card hero"></div>
+      <div id="details" class="grid"></div>
+      <h2>5-Day Forecast</h2>
+      <div id="days" class="forecast"></div>
+    </section>
+
+    <footer>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (free, no API key)</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
